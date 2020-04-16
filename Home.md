@@ -25,6 +25,7 @@
 
 ## Laborator 4
 * Dezvoltarea interfeței vizuale. Exemplificări ale modelului declarativ și procedural.
+* [Design procedural vs declarativ de interefete si formulare](http://www.itcsolutions.eu/ro/2011/09/19/tutorial-android-design-procedural-vs-declarativ-de-interefete-si-formulare/)
 
 ## Laborator 5
 * Implementarea diferitelor tipuri de layouts specifice domeniului. Dezvoltarea unui formular Android. Modelul de date. Utilizarea de controale simple (TextView, EditText, Spinner, Button, CheckBox, ProgressBar, RatingBar, Switch)
