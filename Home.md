@@ -2,6 +2,9 @@
 * [Android documentation for app developers](https://developer.android.com/docs)
 * [Android Icons](https://material.io/resources/icons/?style=baseline)
 
+# Link-uri utile
+* [Android Studio shortcut to override standard method](https://stackoverflow.com/questions/26574277/how-to-override-method-via-keyboard-shortcut-in-android-studio)
+
 # Structura laboratoare
 
 ## Laborator 1
