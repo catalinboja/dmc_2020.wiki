@@ -23,3 +23,6 @@
 
 ## Laborator 5
 * Implementarea diferitelor tipuri de layouts specifice domeniului. Dezvoltarea unui formular Android. Modelul de date. Utilizarea de controale simple (TextView, EditText, Spinner, Button, CheckBox, ProgressBar, RatingBar, Switch)
+
+## Laborator 6
+* Dezvoltarea unei aplicații Android utilizând fragmente. Utilizarea de controale vizuale complexe (ListView, GridView, CalendarView, Date/TimePicker, etc.)
