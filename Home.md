@@ -1,0 +1,25 @@
+# Resurse recomandate
+* [Android documentation for app developers](https://developer.android.com/docs)
+
+# Structura laboratoare
+
+## Laborator 1
+* Mediu de programare Android Studio
+* Configurare SDK manager
+* Definire dispozitiv virtual (AVD Manager)
+* LogCat
+* Structura proiect Android - Exemplificare cu o aplicatie tip "Hello World"
+* Resurse [Build your first app](https://developer.android.com/training/basics/firstapp)
+
+## Laborator 2
+* Instrumente de dezvoltare de aplicații pentru Android. Aplicația Hello World. Lucrul cu Android Studio. Depanare aplicații Android.
+
+## Laborator 3
+* Lucrul cu activități și mesaje. Prezentarea ciclului de viață al unei activități.
+* [Start another activity](https://developer.android.com/training/basics/firstapp/starting-activity)
+
+## Laborator 4
+* Dezvoltarea interfeței vizuale. Exemplificări ale modelului declarativ și procedural.
+
+## Laborator 5
+* Implementarea diferitelor tipuri de layouts specifice domeniului. Dezvoltarea unui formular Android. Modelul de date. Utilizarea de controale simple (TextView, EditText, Spinner, Button, CheckBox, ProgressBar, RatingBar, Switch)
