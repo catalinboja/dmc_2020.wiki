@@ -23,6 +23,7 @@
 * Lucrul cu activități și mesaje. Prezentarea ciclului de viață al unei activități.
 * [Start another activity](https://developer.android.com/training/basics/firstapp/starting-activity)
 * [Concepte, activitati si resurse ale unei aplicatii Android](http://www.itcsolutions.eu/ro/2011/09/08/android-tutorial-concepte-activitati-si-resurse-ale-unei-aplicatii-android/)
+* [Cum sa construiesti si sa afisezi o noua activitate, fereastra sau formular](http://www.itcsolutions.eu/ro/2011/10/08/tutorial-android-6-cum-sa-construiesti-si-sa-afisezi-o-noua-activitate-fereastra-sau-formular/)
 
 ## Laborator 4
 * Dezvoltarea interfeței vizuale. Exemplificări ale modelului declarativ și procedural.
