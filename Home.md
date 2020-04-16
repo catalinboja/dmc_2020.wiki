@@ -6,6 +6,12 @@
 * [Android Studio Keyboard Shortcuts](https://developer.android.com/studio/intro/keyboard-shortcutsAn)
 * [Android Studio shortcut to override standard method](https://stackoverflow.com/questions/26574277/how-to-override-method-via-keyboard-shortcut-in-android-studio)
 
+# Instrumente
+## Prototipizare
+* [https://marvelapp.com/](https://marvelapp.com/)
+* [https://proto.io/](https://proto.io/)
+* [Pencil](https://pencil.evolus.vn/)
+
 # Structura laboratoare
 
 ## Laborator 1
