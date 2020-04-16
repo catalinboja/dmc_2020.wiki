@@ -1,5 +1,6 @@
 # Resurse recomandate
 * [Android documentation for app developers](https://developer.android.com/docs)
+* [Android Icons](https://material.io/resources/icons/?style=baseline)
 
 # Structura laboratoare
 
